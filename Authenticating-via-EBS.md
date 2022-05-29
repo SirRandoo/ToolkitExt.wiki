@@ -18,7 +18,7 @@ The first segment is the token and the second segment is the channel id separate
 
 Headers
 ```
-Authorization: Bearer + Token
+Authorization: Bearer {Token}
 ```
 Body
 ```
