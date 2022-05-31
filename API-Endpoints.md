@@ -126,10 +126,7 @@ Create a new poll if one doesn't already exist
 {
     "error": "cannot create multiple polls",
     "data": {
-        "id": 3,
-        "provider_id": "123456789",
-        "end_time": 1,
-        "poll_data": ...
+        "info about current poll...."
     }
 }
 ```
