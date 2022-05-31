@@ -39,3 +39,97 @@ Show a single Account if current User has access permissions to it.
 **Code** : `200 OK`
 
 **Content** : `Redirect to login page`
+
+
+# Create Poll
+
+Create a new poll if one doesn't already exist
+
+**URL** : `/api/broadcasting/polls/create`
+
+**URL Parameters** : `None`
+
+**Method** : `POST`
+
+**Auth required** : YES | Broadcast Auth Key
+
+**Data**:
+```
+{
+    "title": "Lorem Ipsum",
+    "options": [
+        {
+            "value": "option-1",
+            "label": "Option 1"
+        },
+        {
+            "value": "option-2",
+            "label": "Option 2"
+        }
+    ]
+}
+```
+
+## Success Response
+
+**Condition** : If a poll doesn't exist for the current channel and the poll data can be validated
+
+**Code** : `200 OK`
+
+**Content example**
+
+```json
+{
+    "provider_id": "123456789",
+    "poll_data": {
+        "title": "Lorem Ipsum",
+        "options": [
+            {
+                "value": "option-1",
+                "label": "Option 1"
+            },
+            {
+                "value": "option-2",
+                "label": "Option 2"
+            }
+        ]
+    },
+    "end_time": 1,
+    "updated_at": "2022-05-31T20:07:16.000000Z",
+    "created_at": "2022-05-31T20:07:16.000000Z",
+    "id": 2
+}
+```
+
+## Error Responses
+
+**Condition** : If the data of the poll can not be validated
+
+**Code** : `200 OK`
+
+**Content**
+```json
+{
+    "error": "There were some issues validating poll data",
+    "data": [
+        "The options.0.label field is required when options.0.value is present."
+    ]
+}
+```
+
+**Condition** : If a poll for the provider_id already has an active poll
+
+**Code** : `200 OK`
+
+**Content**
+```json
+{
+    "error": "cannot create multiple polls",
+    "data": {
+        "id": 3,
+        "provider_id": "123456789",
+        "end_time": 1,
+        "poll_data": ...
+    }
+}
+```
