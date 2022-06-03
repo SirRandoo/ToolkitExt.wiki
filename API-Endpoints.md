@@ -130,3 +130,27 @@ Create a new poll if one doesn't already exist
     }
 }
 ```
+
+# Delete Poll
+
+Create a new poll if one doesn't already exist
+
+**URL** : `/api/broadcasting/polls/delete`
+
+**URL Parameters** : `None`
+
+**Method** : `DELETE`
+
+**Auth required** : YES | Broadcast Auth Key
+
+## Success Response
+
+**Condition** : If a poll exists then delete it
+
+**Code** : `200 OK`
+
+## Error Responses
+
+**Condition** : If a poll does not exist for the current channel
+
+**Code** : `205 OK`
