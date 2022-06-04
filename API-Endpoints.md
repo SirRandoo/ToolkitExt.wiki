@@ -57,6 +57,7 @@ Create a new poll if one doesn't already exist
 ```
 {
     "title": "Lorem Ipsum",
+    "length": 2, // minutes (integer)
     "options": [
         {
             "value": "option-1",
@@ -81,23 +82,22 @@ Create a new poll if one doesn't already exist
 ```json
 {
     "provider_id": "123456789",
-    "poll_data": {
-        "title": "Lorem Ipsum",
-        "options": [
-            {
-                "value": "option-1",
-                "label": "Option 1"
-            },
-            {
-                "value": "option-2",
-                "label": "Option 2"
-            }
-        ]
-    },
-    "end_time": 1,
-    "updated_at": "2022-05-31T20:07:16.000000Z",
-    "created_at": "2022-05-31T20:07:16.000000Z",
-    "id": 2
+    "title": "Lorem Ipsum",
+    "options": [
+        {
+            "value": "option-1",
+            "label": "Option 1"
+        },
+        {
+            "value": "option-2",
+            "label": "Option 2"
+        }
+    ],
+    "length": 2,
+    "end_time": 1654313206,
+    "updated_at": "2022-06-04T03:24:46.000000Z",
+    "created_at": "2022-06-04T03:24:46.000000Z",
+    "id": 139
 }
 ```
 
@@ -148,6 +148,18 @@ Create a new poll if one doesn't already exist
 **Condition** : If a poll exists then delete it
 
 **Code** : `200 OK`
+
+**Content**
+```json
+{
+    "votes": [
+        {
+            "provider_id": "123456789",
+            "value": "option-1"
+        }
+    ]
+}
+```
 
 ## Error Responses
 
