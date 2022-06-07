@@ -61,11 +61,13 @@ Create a new poll if one doesn't already exist
     "options": [
         {
             "value": "option-1",
-            "label": "Option 1"
+            "label": "Option 1",
+            "tooltip": "lorem ipsum"
         },
         {
             "value": "option-2",
-            "label": "Option 2"
+            "label": "Option 2",
+            "tooltip": "lorem ipsum"
         }
     ]
 }
