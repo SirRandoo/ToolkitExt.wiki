@@ -1,6 +1,6 @@
 # Retrieve Broadcast token
 
-Show a single Account if current User has access permissions to it.
+Return an auth key for a private channel if the token provided verifies channel ownership.
 
 **URL** : `/api/broadcasting/auth`
 
