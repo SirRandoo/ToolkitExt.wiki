@@ -171,7 +171,7 @@ Create a new poll if one doesn't already exist
 
 # Poll Settings
 
-Create a new poll if one doesn't already exist
+Get an instance of PollSettings for the providerId
 
 **URL** : `/api/settings/polls/{providerId}`
 
