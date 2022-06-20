@@ -168,3 +168,39 @@ Create a new poll if one doesn't already exist
 **Condition** : If a poll does not exist for the current channel
 
 **Code** : `205 OK`
+
+# Poll Settings
+
+Create a new poll if one doesn't already exist
+
+**URL** : `/api/settings/polls/{providerId}`
+
+**URL Parameters** : `None`
+
+**Method** : `GET`
+
+**Auth required** : NO
+
+## Success Response
+
+**Condition** : If poll settings exist for provided providerId
+
+**Code** : `200 OK`
+
+**Content**
+```json
+{
+    "provider_id": "123456789",
+    "poll_duration": 5, // minutes (integer)
+}
+```
+
+## Error Responses
+
+**Condition** : If poll settings model doesn't exist for the providerId
+
+**Code** : `200 OK`
+**Content**
+```json
+{}
+```
