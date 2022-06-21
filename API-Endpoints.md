@@ -14,7 +14,7 @@ Return an auth key for a private channel if the token provided verifies channel 
 ```json
 {
     "socket_id": "socketId"
-    "channel_name": "private-private.+ channelId" 
+    "channel_name": "private-private.+channelId" 
 }
 ```
 
