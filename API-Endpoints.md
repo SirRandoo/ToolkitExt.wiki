@@ -8,7 +8,7 @@ Return an auth key for a private channel if the token provided verifies channel 
 
 **Method** : `POST`
 
-**Auth required** : YES | Broadcast Auth Key
+**Auth required** : YES | Broadcaster Key
 
 **Data**:
 ```json
@@ -51,7 +51,7 @@ Create a new poll if one doesn't already exist
 
 **Method** : `POST`
 
-**Auth required** : YES | Broadcast Auth Key
+**Auth required** : YES | Broadcaster Key
 
 **Data**:
 ```json
@@ -143,7 +143,7 @@ Create a new poll if one doesn't already exist
 
 **Method** : `DELETE`
 
-**Auth required** : YES | Broadcast Auth Key
+**Auth required** : YES | Broadcaster Key
 
 ## Success Response
 
