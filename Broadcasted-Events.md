@@ -13,15 +13,17 @@ Sends a array of attributes for the vote
 }
 ```
 
+# Poll Settings Update
 
+Sends a array of attributes off poll settings
 
+**Condition** : When a broadcasters poll settings are updated
 
-**Code** : `200 OK`
-
-**Content example**
-
+**Data**:
 ```json
 {
-    "auth":"290b2ad39f7d58165:8c54592ace5d84055a561fc353f9fb74f95cb8749a5b"
+  "provider_id": "123456789",
+  "duration": 5,
+  "interval": 10
 }
 ```
