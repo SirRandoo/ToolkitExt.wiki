@@ -11,7 +11,7 @@ Return an auth key for a private channel if the token provided verifies channel 
 **Auth required** : YES | Broadcast Auth Key
 
 **Data**:
-```
+```json
 {
     socket_id: socketId
     channel_name: "private-private." + channelId
@@ -54,7 +54,7 @@ Create a new poll if one doesn't already exist
 **Auth required** : YES | Broadcast Auth Key
 
 **Data**:
-```
+```json
 {
     "title": "Lorem Ipsum",
     "length": 2, // minutes (integer)
