@@ -1,3 +1,5 @@
+Broadcasted Events are data messages that are meant for the private pusher socket.
+
 # Viewer Voted
 
 Sends a array of attributes for the vote
