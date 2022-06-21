@@ -192,6 +192,7 @@ Get an instance of PollSettings for the providerId
 {
     "provider_id": "123456789",
     "poll_duration": 5, // minutes (integer)
+    "poll_interval": 1 // minutes (integer)
 }
 ```
 
