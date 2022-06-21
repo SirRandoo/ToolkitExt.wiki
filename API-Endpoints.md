@@ -191,17 +191,7 @@ Get an instance of PollSettings for the providerId
 ```json
 {
     "provider_id": "123456789",
-    "poll_duration": 5, // minutes (integer)
-    "poll_interval": 1 // minutes (integer)
+    "duration": 5, // minutes (integer)
+    "interval": 1 // minutes (integer)
 }
-```
-
-## Error Responses
-
-**Condition** : If poll settings model doesn't exist for the providerId
-
-**Code** : `200 OK`
-**Content**
-```json
-{}
 ```
