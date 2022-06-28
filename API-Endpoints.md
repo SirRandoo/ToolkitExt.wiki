@@ -195,3 +195,56 @@ Get an instance of PollSettings for the providerId
     "interval": 1 // minutes (integer)
 }
 ```
+
+# Initialize IncidentDefs
+
+Sync the servers list of incidentDefs to match the mod packs incidentDefs
+
+**URL** : `/api/initialize/incident-defs/update`
+
+**URL Parameters** : `None`
+
+**Method** : `POST`
+
+**Auth required** : YES | Broadcaster Key
+
+**Data**:
+```json
+[
+    {
+        "def_name": "testEvent",
+        "mod_id": "hodlsawesomemod",
+        "label": "Test Event",
+        "letter_label": "TestEvent",
+        "letter_text": "This is an awesome event that will occur in a colony of pawns."
+    },
+]
+```
+
+## Success Response
+
+**Condition** : If the validation succeeds
+
+**Code** : `200 OK`
+
+**Content example**
+
+```json
+{
+    "success":"Incident Defs updated"
+}
+```
+
+## Error Responses
+
+**Condition** : Tried to post more than 250 incidentDefs at a time or the new incidentDefs would allow the user to have more than 500 records.
+
+**Code** : `200 OK`
+
+**Content** : 
+```json
+{
+    "error":"Too many incident definitions"
+}
+```
+
