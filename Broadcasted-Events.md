@@ -6,6 +6,8 @@ Sends a array of attributes for the vote
 
 **Condition** : When a viewer submits a valid vote
 
+**Broadcasted As** : viewer-voted
+
 **Data**:
 ```json
 {
@@ -20,6 +22,8 @@ Sends a array of attributes for the vote
 Sends a array of attributes off poll settings
 
 **Condition** : When a broadcasters poll settings are updated
+
+**Broadcasted As** : pollsettings-update
 
 **Data**:
 ```json
