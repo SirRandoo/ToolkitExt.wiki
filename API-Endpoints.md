@@ -215,8 +215,7 @@ Sync the servers list of incidentDefs to match the mod packs incidentDefs
         "def_name": "testEvent",
         "mod_id": "hodlsawesomemod",
         "label": "Test Event",
-        "letter_label": "TestEvent",
-        "letter_text": "This is an awesome event that will occur in a colony of pawns."
+        "description": "This is an awesome event that will occur in a colony of pawns. (optional)"
     },
 ]
 ```
