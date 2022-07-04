@@ -33,3 +33,34 @@ Sends a array of attributes off poll settings
   "interval": 10
 }
 ```
+
+# Queued Poll Created
+
+Sends a array of attributes off a queued poll
+
+**Condition** : When a broadcasters polls a queue
+
+**Broadcasted As** : queuedpoll-created
+
+**Data**:
+```json
+{
+  "id": 5,
+  "title": null,
+  "options": [
+    {
+      "def_name": "testEvent5",
+      "mod_id": "hodlsawesomemod",
+      "label": "Angry Turtles"
+    },
+    {
+      "def_name": "testEvent6",
+      "mod_id": "hodlsawesomemod",
+      "label": "Massive Drop Raid"
+    }
+  ],
+  "length": 2,
+  "delay": null,
+  "validated": 0
+}
+```
