@@ -247,3 +247,56 @@ Sync the servers list of incidentDefs to match the mod packs incidentDefs
 }
 ```
 
+# Validate Queued Poll
+
+Return a validation response to a queued poll request
+
+**URL** : `/api/broadcasting/polls/queued/update/{id}`
+
+**URL Parameters** : `None`
+
+**Method** : `POST`
+
+**Auth required** : YES | Broadcaster Key
+
+**Data**:
+```json
+[
+    {
+        "validated": false,
+        "validation_error": "Event is not possible",
+    },
+]
+```
+
+**Validation Rules**:
+* validated: "required|boolean"
+* validation_error: "nullable|string|max:255"
+
+## Success Response
+
+**Condition** : If the validation succeeds
+
+**Code** : `200 OK`
+
+**Content example**
+
+```json
+{
+    "success":"Poll validated successfully"
+}
+```
+
+## Error Responses
+
+**Condition** : The validation request cannot be validated
+
+**Code** : `400 OK`
+
+**Content** : 
+```json
+{
+    "error": "There was an error validating the poll",
+    "message": "validated must be of type boolean"
+}
+```
