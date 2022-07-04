@@ -251,7 +251,7 @@ Sync the servers list of incidentDefs to match the mod packs incidentDefs
 
 Return a validation response to a queued poll request
 
-**URL** : `/api/broadcasting/polls/queued/update/{id}`
+**URL** : `/api/broadcasting/polls/queue/update/{id}`
 
 **URL Parameters** : `None`
 
@@ -298,5 +298,32 @@ Return a validation response to a queued poll request
 {
     "error": "There was an error validating the poll",
     "message": "validated must be of type boolean"
+}
+```
+
+# Delete Queued Poll
+
+Return a validation response to a queued poll request
+
+**URL** : `/api/broadcasting/polls/queue/delete/{id}`
+
+**URL Parameters** : `None`
+
+**Method** : `DELETE`
+
+**Auth required** : YES | Broadcaster Key
+
+
+## Success Response
+
+**Condition** : If the validation succeeds
+
+**Code** : `200 OK`
+
+**Content example**
+
+```json
+{
+    "success":"Poll deleted successfully"
 }
 ```
