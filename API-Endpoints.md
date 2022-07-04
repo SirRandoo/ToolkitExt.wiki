@@ -28,7 +28,8 @@ Return an auth key for a private channel if the token provided verifies channel 
 
 ```json
 {
-    "auth":"290b2ad39f7d58165:8c54592ace5d84055a561fc353f9fb74f95cb8749a5b"
+    "auth":"290b2ad39f7d58165:8c54592ace5d84055a561fc353f9fb74f95cb8749a5b",
+    "channel_data": "{\"user_id\":\"54\",\"user_info\":{\"name\":\"broadcaster\"}}"
 }
 ```
 
