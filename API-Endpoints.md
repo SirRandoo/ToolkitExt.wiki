@@ -291,7 +291,7 @@ Return a validation response to a queued poll request
 
 **Condition** : The validation request cannot be validated
 
-**Code** : `400 OK`
+**Code** : `400 BAD REQUEST`
 
 **Content** : 
 ```json
@@ -327,3 +327,9 @@ Return a validation response to a queued poll request
     "success":"Poll deleted successfully"
 }
 ```
+
+## Error Responses
+
+**Condition** : The requested resource could not be found
+
+**Code** : `404 NOT FOUND`
