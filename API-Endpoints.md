@@ -334,3 +334,63 @@ Return a validation response to a queued poll request
 **Condition** : The requested resource could not be found
 
 **Code** : `404 NOT FOUND`
+
+# Get Queued Polls
+
+Return all queued polls
+
+**URL** : `/api/broadcasting/polls/queue/index/{providerId}`
+
+**URL Parameters** : `page`
+
+**Method** : `GET`
+
+**Auth required** : YES | Broadcaster Key
+
+
+## Success Response
+
+**Condition** : If QueuedPolls exist
+
+**Code** : `200 OK`
+
+**Content example**
+
+```json
+{
+    "current_page": 1,
+    "data": [
+        {
+            "id": 2,
+            "title": "What event should happen next?",
+            "options": [
+                {
+                    "def_name": "animalsWanderIn",
+                    "mod_id": "core",
+                    "label": "Animals Wander In"
+                },
+                {
+                    "def_name": "manInBlack",
+                    "mod_id": "core",
+                    "label": "Man In Black"
+                }
+            ],
+            "length": 2,
+            "delay": null,
+            "validated": 0,
+            "validation_error": null,
+            "created_by_id": 1,
+            "provider_id": "124055459",
+            "created_at": "2022-07-04T04:24:18.000000Z",
+            "updated_at": "2022-07-04T04:24:18.000000Z"
+        },
+    ],
+    "next_page_url": "http://toolkit-ext.com/api/broadcasting/polls/queue/index/124055459?page=2",
+    "path": "http://toolkit-ext.com/api/broadcasting/polls/queue/index/124055459",
+    "per_page": 10,
+    "prev_page_url": null,
+    "to": 6,
+    "total": 6
+}
+```
+
