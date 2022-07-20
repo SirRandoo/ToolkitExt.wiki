@@ -8,6 +8,8 @@ Sends a array of attributes for the vote
 
 **Broadcasted As** : `App\Events\ViewerVoted`
 
+**Broadcasted To** : `gameclient`, `dashboard`
+
 **Data**:
 ```json
 {
@@ -25,6 +27,8 @@ Sends a array of attributes off poll settings
 
 **Broadcasted As** : `App\Events\PollSettingsUpdate`
 
+**Broadcasted To** : `gameclient`, `dashboard`
+
 **Data**:
 ```json
 {
@@ -41,6 +45,8 @@ Sends a array of attributes off a queued poll
 **Condition** : When a broadcasters polls a queue
 
 **Broadcasted As** : `App\Events\QueuedPollCreated`
+
+**Broadcasted To** : `gameclient`, `dashboard`
 
 **Data**:
 ```json
@@ -73,6 +79,8 @@ Sends an id and provider_id of the deleted queued poll
 
 **Broadcasted As** : `App\Events\QueuedPollDeleted`
 
+**Broadcasted To** : `gameclient`, `dashboard`
+
 **Data**:
 ```json
 {
@@ -88,6 +96,8 @@ Sends attributes of active poll
 **Condition** : When a game client activates a poll
 
 **Broadcasted As** : `App\Events\PollCreated`
+
+**Broadcasted To** : `dashboard`
 
 **Data**:
 ```json
