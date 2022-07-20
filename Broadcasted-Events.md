@@ -64,3 +64,20 @@ Sends a array of attributes off a queued poll
   "validated": 0
 }
 ```
+
+# Queued Poll Delete
+
+Sends an id and provider_id of the deleted queued poll
+
+**Condition** : When a broadcasters polls a queue
+
+**Broadcasted As** : `App\\Events\\QueuedPollDeleted`
+
+**Data**:
+```json
+{
+  "id": 1,
+  "providerId": "123456789"
+}
+```
+
