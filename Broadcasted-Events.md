@@ -6,7 +6,7 @@ Sends a array of attributes for the vote
 
 **Condition** : When a viewer submits a valid vote
 
-**Broadcasted As** : `App\\Events\\ViewerVoted`
+**Broadcasted As** : `App\Events\ViewerVoted`
 
 **Data**:
 ```json
@@ -23,7 +23,7 @@ Sends a array of attributes off poll settings
 
 **Condition** : When a broadcasters poll settings are updated
 
-**Broadcasted As** : `App\\Events\\PollSettingsUpdate`
+**Broadcasted As** : `App\Events\PollSettingsUpdate`
 
 **Data**:
 ```json
@@ -40,7 +40,7 @@ Sends a array of attributes off a queued poll
 
 **Condition** : When a broadcasters polls a queue
 
-**Broadcasted As** : `App\\Events\\QueuedPollCreated`
+**Broadcasted As** : `App\Events\QueuedPollCreated`
 
 **Data**:
 ```json
@@ -71,7 +71,7 @@ Sends an id and provider_id of the deleted queued poll
 
 **Condition** : When a broadcasters deletes a poll from queue
 
-**Broadcasted As** : `App\\Events\\QueuedPollDeleted`
+**Broadcasted As** : `App\Events\QueuedPollDeleted`
 
 **Data**:
 ```json
