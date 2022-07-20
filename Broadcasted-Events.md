@@ -69,7 +69,7 @@ Sends a array of attributes off a queued poll
 
 Sends an id and provider_id of the deleted queued poll
 
-**Condition** : When a broadcasters polls a queue
+**Condition** : When a broadcasters deletes a poll from queue
 
 **Broadcasted As** : `App\\Events\\QueuedPollDeleted`
 
