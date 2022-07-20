@@ -135,6 +135,7 @@ Sends id of deleted poll
 **Data**:
 ```json
 {
-  "id": 5
+  "id": 1,
+  "providerId": "123456789"
 }
 ```
