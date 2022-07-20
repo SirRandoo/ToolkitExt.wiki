@@ -121,3 +121,20 @@ Sends attributes of active poll
   "validated": 0
 }
 ```
+
+# Poll Delete
+
+Sends id of deleted poll
+
+**Condition** : When a game client deletes a poll
+
+**Broadcasted As** : `App\Events\PollDeleted`
+
+**Broadcasted To** : `dashboard`
+
+**Data**:
+```json
+{
+  "id": 5
+}
+```
