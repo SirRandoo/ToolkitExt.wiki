@@ -81,3 +81,33 @@ Sends an id and provider_id of the deleted queued poll
 }
 ```
 
+# Poll Created
+
+Sends attributes of active poll
+
+**Condition** : When a game client activates a poll
+
+**Broadcasted As** : `App\Events\PollCreated`
+
+**Data**:
+```json
+{
+  "id": 5,
+  "title": null,
+  "options": [
+    {
+      "def_name": "testEvent5",
+      "mod_id": "hodlsawesomemod",
+      "label": "Angry Turtles"
+    },
+    {
+      "def_name": "testEvent6",
+      "mod_id": "hodlsawesomemod",
+      "label": "Massive Drop Raid"
+    }
+  ],
+  "length": 2,
+  "delay": null,
+  "validated": 0
+}
+```
