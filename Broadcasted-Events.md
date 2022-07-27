@@ -89,6 +89,26 @@ Sends an id and provider_id of the deleted queued poll
 }
 ```
 
+# QueuedPoll Validated
+
+Sends id, validation info, and created by id
+
+**Condition** : When a game client validates a queued poll
+
+**Broadcasted As** : `App\Events\QueuedPollValidated`
+
+**Broadcasted To** : `dashboard`
+
+**Data**:
+```json
+{
+  "id": 1,
+  "validated": "0|1",
+  "validation_error": "nullable|string",
+  "created_by_id": 1
+}
+```
+
 # Poll Created
 
 Sends attributes of active poll
@@ -137,25 +157,5 @@ Sends id of deleted poll
 {
   "id": 1,
   "providerId": "123456789"
-}
-```
-
-# Poll Validated
-
-Sends id, validation info, and created by id
-
-**Condition** : When a game client validates a queued poll
-
-**Broadcasted As** : `App\Events\QueuedPollValidated`
-
-**Broadcasted To** : `dashboard`
-
-**Data**:
-```json
-{
-  "id": 1,
-  "validated": "0|1",
-  "validation_error": "nullable|string",
-  "created_by_id": 1
 }
 ```
