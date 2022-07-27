@@ -89,7 +89,7 @@ Sends an id and provider_id of the deleted queued poll
 }
 ```
 
-# QueuedPoll Validated
+# Queued Poll Validated
 
 Sends id, validation info, and created by id
 
