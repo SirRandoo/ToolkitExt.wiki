@@ -1,4 +1,4 @@
-Broadcasted Events are data messages that are meant for the private pusher socket.
+Broadcasted Events are data messages that are meant for the private pusher socket. Events initiated by gameclient are only broadcasted to dashboard.
 
 # Viewer Voted
 
