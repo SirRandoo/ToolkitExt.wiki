@@ -192,8 +192,9 @@ Get an instance of PollSettings for the providerId
 ```json
 {
     "provider_id": "123456789",
-    "duration": 5, // minutes (integer)
-    "interval": 1 // minutes (integer)
+    "duration": "integer (minutes)",
+    "interval": "integer (minutes)",
+    "automated_polls": "boolean"
 }
 ```
 
