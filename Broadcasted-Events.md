@@ -1,5 +1,24 @@
 Broadcasted Events are data messages that are meant for the private pusher socket. Events initiated by gameclient are only broadcasted to dashboard.
 
+# Broadcaster Live Update
+
+Sends the current status of a broadcaster
+
+**Condition** : When a broadcaster goes live or offline
+
+**Broadcasted As** : `App\Events\BroadcasterLiveUpdate`
+
+**Broadcasted To** : `dashboard`
+
+**Data**:
+```json
+{
+  "provider_id": "123456789",
+  "is_live": "bool"
+}
+```
+
+
 # Viewer Voted
 
 Sends a array of attributes for the vote
